@@ -42,7 +42,7 @@ In this module there is a class that takes care of the interaction with GIPHY pr
 | name      |  type     | data type               | description                                                           |
 |-----------|-----------|-------------------------|-----------------------------------------------------------------------|
 | query      |  required | string   | The query to   |
-| limit      |  required | integer  | Limit the number of the results to a certain number  |
+| limit      |  required | integer  | Maximum number of results, between 1 and 50  |
 
 ## How to use
 
